@@ -1,4 +1,4 @@
-const API_BASE = 'https://your-backend-url.onrender.com'; // You'll update this after deploying backend
+const API_BASE = 'https://anonymous-chat-backend-jp0l.onrender.com/'; // You'll update this after deploying backend
 
 // DOM Elements
 const loginScreen = document.getElementById('loginScreen');
